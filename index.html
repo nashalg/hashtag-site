@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hashtag Activism — Research</title>
+  <meta name="description" content="Hashtag Activism: Can Online Advocacy Create Real-World Change? Research website with images, key concepts, case study and downloads." />
+  <style>
+    :root{
+      --bg:#e6fbff; /* light teal */
+      --card:#ffffff;
+      --accent:#0077b6; /* deep blue */
+      --muted:#6b7280;
+      --accent-2:#ff9f1c; /* warm orange */
+      --maxw:1100px;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#fff7e6);
+      color:#111827;
+      line-height:1.5;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    header{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:white;
+      padding:28px 16px;
+      box-shadow:0 6px 18px rgba(43,123,228,0.12);
+      position:relative;
+    }
+    .header-image{
+      position:absolute;
+      top:16px;
+      right:16px;
+      width:120px;
+      height:120px;
+      border-radius:10px;
+      object-fit:cover;
+      box-shadow:0 6px 20px rgba(0,0,0,0.2);
+      border:3px solid white;
+    }
+    @media(min-width:768px){
+      .header-image{width:140px;height:140px}
+    }
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{
+      width:64px;height:64px;border-radius:10px;
+      background:#fff3;color:var(--accent);
+      display:inline-grid;place-items:center;font-weight:700;
+      box-shadow:0 6px 20px rgba(0,0,0,0.08);
+    }
+    nav{margin-top:12px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:white;text-decoration:none;padding:8px 12px;border-radius:8px;opacity:0.95}
+    nav a:hover{opacity:1;box-shadow:inset 0 -2px rgba(255,255,255,0.06)}
+    main{padding:28px 16px}
+    .hero{
+      display:grid;grid-template-columns:1fr;gap:18px;
+      align-items:center;margin-bottom:24px;
+    }
+    @media(min-width:900px){.hero{grid-template-columns:1fr 380px}}
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    h1{margin:0;font-size:28px}
+    h2{color:#0f172a;margin:0 0 8px 0}
+    p.lead{color:var(--muted);margin:6px 0 0 0}
+    section{margin-bottom:18px}
+    .grid-2{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:900px){.grid-2{grid-template-columns:2fr 1fr}}
+    .list{display:flex;flex-direction:column;gap:8px}
+    .badge{display:inline-block;padding:6px 10px;background:#eef6ff;border-radius:999px;color:var(--accent);font-weight:600}
+    .img-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    @media(min-width:900px){.img-grid{grid-template-columns:repeat(3,1fr)}}
+    .img-grid img{width:100%;height:160px;object-fit:cover;border-radius:10px;border:1px solid rgba(10,10,10,0.04)}
+    /* Left side circular thumbnail gallery (in-flow, bigger, labeled, chained) */
+    .side-gallery{position:relative;display:flex;flex-direction:column;gap:18px;z-index:20;align-items:center;width:160px;margin-right:18px}
+    .side-gallery .item{position:relative;display:flex;flex-direction:column;align-items:center;width:160px}
+    .side-gallery img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,0.95);box-shadow:0 8px 22px rgba(2,6,23,0.22);cursor:pointer}
+    .side-gallery .label{margin-top:8px;color:white;font-weight:700;font-size:14px;text-align:center;line-height:1}
+    /* vertical chain line between items */
+    .side-gallery .item::after{content:"";position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 6px);width:6px;height:40px;background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.25));border-radius:4px}
+    .side-gallery .item:last-child::after{display:none}
+    @media(min-width:900px){
+      main.container{display:flex;align-items:flex-start;gap:24px}
+      .side-gallery img{width:140px;height:140px}
+      .side-gallery .item{width:180px}
+      .side-gallery .label{font-size:15px}
+      .content{flex:1}
+    }
+    @media(max-width:900px){.side-gallery{display:none}}
+    .downloads{display:flex;flex-wrap:wrap;gap:10px}
+    .btn{
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;
+      box-shadow:0 8px 18px rgba(43,123,228,0.18);
+      display:inline-flex;gap:8px;align-items:center;
+    }
+    .muted{color:var(--muted)}
+    footer{padding:24px 16px;background:#fff; border-top:1px solid rgba(15,23,42,0.03);margin-top:36px}
+    .cite{font-size:14px}
+    .modal{position:fixed;inset:0;display:none;background:rgba(0,0,0,0.6);align-items:center;justify-content:center;padding:24px}
+    .modal .modal-inner{max-width:1000px;width:100%;background:white;border-radius:12px;padding:16px}
+    .close{background:#111827;color:white;padding:6px 10px;border-radius:8px;text-decoration:none}
+    .kicker{font-size:13px;color:var(--muted);font-weight:600}
+    code{background:#f3f4f6;padding:4px 6px;border-radius:6px;font-family:monospace}
+    .section-title{display:flex;align-items:center;gap:12px}
+    .section-title .dot{width:12px;height:12px;border-radius:3px;background:var(--accent);display:inline-block}
+  </style>
+</head>
+<body>
+
+<header>
+  <img id="header-img" src="/header-image" alt="Hashtag Activism" class="header-image" />
+  <div class="container">
+    <div class="brand">
+      <div class="logo">HA</div>
+      <div>
+        <div style="font-weight:700">Hashtag Activism</div>
+        <div style="font-size:13px;opacity:0.9">Can Online Advocacy Create Real-World Change?</div>
+      </div>
+    </div>
+
+    <nav style="margin-top:14px">
+      <a href="#intro">Intro</a>
+      <a href="#awareness">Awareness</a>
+      <a href="#mobilize">Mobilize</a>
+      <a href="#factors">Factors</a>
+      <a href="#counter">Counter</a>
+      <a href="#gallery">Images</a>
+      <a href="#downloads">Downloads</a>
+    </nav>
+    <!-- Small upload form for replacing header image (development convenience) -->
+    <form id="upload-header-form" action="/upload-header" method="post" enctype="multipart/form-data" style="margin-top:12px;display:flex;gap:8px;align-items:center">
+      <label style="color:white;font-size:13px;margin-right:6px">Header image</label>
+      <input type="file" name="header" accept="image/*" />
+      <button type="submit" class="btn" style="padding:8px 10px;">Upload</button>
+    </form>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Left-side circular thumbnail gallery (uses same images) -->
+  <div class="side-gallery" aria-hidden="false">
+    <div class="item"><img src="./hashtag_images/000.svg" alt="visual 1" onclick="openModal('./hashtag_images/000.svg')" /><span class="label">Awareness</span></div>
+    <div class="item"><img src="./hashtag_images/001.svg" alt="visual 2" onclick="openModal('./hashtag_images/001.svg')" /><span class="label">Engagement</span></div>
+    <div class="item"><img src="./hashtag_images/002.svg" alt="visual 3" onclick="openModal('./hashtag_images/002.svg')" /><span class="label">Impact</span></div>
+    <div class="item"><img src="./hashtag_images/003.svg" alt="visual 4" onclick="openModal('./hashtag_images/003.svg')" /><span class="label">Change</span></div>
+    <div class="item"><img src="./hashtag_images/004.svg" alt="visual 5" onclick="openModal('./hashtag_images/004.svg')" /><span class="label">Voice</span></div>
+    <div class="item"><img src="./hashtag_images/005.svg" alt="visual 6" onclick="openModal('./hashtag_images/005.svg')" /><span class="label">Solidarity</span></div>
+  </div>
+  <div class="content">
+  <div class="hero">
+    <div class="card">
+      <h1>Hashtag Activism: Can Online Advocacy Create Real-World Change?</h1>
+      <p class="lead">A concise overview of digital advocacy: how hashtags amplify voices, trigger offline action, and face both strengths and limits.</p>
+      <p style="margin-top:12px" class="kicker">Key question: <strong>When does online momentum become real-world impact?</strong></p>
+    </div>
+
+    <div class="card">
+      <h2>Quick facts</h2>
+      <div style="margin-top:10px;">
+        <div class="list">
+          <div><span class="badge">48%</span> of U.S. adults say social media is important for raising awareness. <span class="muted">(<em>Auxier & McClain, Pew Research</em>)</span></div>
+          <div><span class="badge">Case study</span> #JusticeForGeorgeFloyd — Instagram activity correlated with protest turnout. <span class="muted">(<em>Chang et al., PLOS ONE</em>)</span></div>
+          <div><span class="badge">Outcomes</span> Policy pressure, corporate changes, protest mobilization, and sustained communities.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Introduction -->
+  <section id="intro" class="card">
+    <div class="section-title"><span class="dot"></span><h2 style="margin:0">Introduction</h2></div>
+    <p>
+      In the twenty-first century, social media has emerged as one of the most influential communication tools in the world. Platforms such as Twitter, Instagram, and TikTok have become central spaces for news sharing, political commentary, and public debate. Within this digital environment, hashtag activism has developed as a powerful form of civic engagement in which users employ hashtags to raise awareness, share personal experiences, and mobilize communities around social issues.
+    </p>
+    <p class="muted">Movements such as <strong>#MeToo</strong>, <strong>#BlackLivesMatter</strong>, and <strong>#ClimateStrike</strong> demonstrate how ordinary individuals use digital tools to speak out against injustice and coordinate collective action.</p>
+  </section>
+
+  <div class="grid-2">
+    <div>
+      <!-- Awareness -->
+      <section id="awareness" class="card">
+        <div class="section-title"><span class="dot" style="background:#D64550"></span><h2>How Hashtag Activism Amplifies Awareness</h2></div>
+        <p>
+          Hashtag activism functions primarily as a visibility-generating mechanism. Scholars such as Moya Bailey note how hashtags bypass media gatekeeping and create spaces where marginalized voices (especially Black women, LGBTQ+ communities, and survivors) share testimony and build solidarity.
+        </p>
+        <p class="muted">
+          By transforming large numbers of individual posts into shared narratives, hashtags can reframe public understanding and prepare online communities for collective action.
+        </p>
+      </section>
+
+      <!-- Mobilize -->
+      <section id="mobilize" class="card" style="margin-top:16px">
+        <div class="section-title"><span class="dot" style="background:#00B4D8"></span><h2>When Digital Movements Lead to Offline Action</h2></div>
+        <p>
+          Online momentum translates into offline mobilization under certain conditions: emotional urgency, clear calls to action (locations, times, safety guidance), and widespread solidarity. The global protests following George Floyd’s murder show how Instagram posts and videos acted as tools for coordination and motivation.
+        </p>
+        <p class="muted">(Chang, Richardson & Ferrara)</p>
+      </section>
+
+      <!-- Counterargument -->
+      <section id="counter" class="card" style="margin-top:16px">
+        <div class="section-title"><span class="dot" style="background:#F5A623"></span><h2>Counterargument: Slacktivism</h2></div>
+        <p>
+          Critics argue that hashtag activism encourages superficial action—reposting a hashtag may feel satisfying but does not always lead to sustained organizing. Scholars warn of performative allyship and short-lived engagement cycles.
+        </p>
+        <p class="muted">However, evidence suggests online participation can be a gateway to deeper civic involvement when paired with organized strategy and digital literacy.</p>
+      </section>
+    </div>
+
+    <aside>
+      <!-- Factors -->
+      <section id="factors" class="card">
+        <div class="section-title"><span class="dot" style="background:#417505"></span><h2>Factors That Influence Success</h2></div>
+        <ul>
+          <li><strong>Media coverage:</strong> mainstream attention amplifies pressure</li>
+          <li><strong>Celebrity/Influencer amplification</strong> can expand reach</li>
+          <li><strong>Organizational strategy:</strong> sustained, coordinated campaigns maintain momentum</li>
+          <li><strong>Institutional responsiveness:</strong> corporate & political willingness to act</li>
+          <li><strong>Context:</strong> internet access, censorship, local politics</li>
+        </ul>
+      </section>
+
+      <!-- Downloads -->
+      <section id="downloads" class="card" style="margin-top:16px">
+        <h2>Downloads</h2>
+        <div class="downloads">
+          <a class="btn" href="./Hashtag_Activism_Illustrated_Infographic.pdf" target="_blank">Download Illustrated Infographic (PDF)</a>
+          <a class="btn" href="./Hashtag_Activism_Infographic_Images.pdf" target="_blank">Download Image Infographic (PDF)</a>
+          <a class="btn" href="./Hashtag_Activism_Poster.pdf" target="_blank">Poster (PDF)</a>
+          <a class="btn" href="./Hashtag_Activism_Poster_HighRes.png" target="_blank">Poster (PNG)</a>
+        </div>
+
+        <hr style="margin:12px 0" />
+        <div style="font-size:14px">
+          <strong>Submit your project link:</strong>
+          <p class="muted" style="margin:6px 0">Share the URL for your research or project so others can view it. If you are running the included Node server, submissions will be saved on the server; otherwise the form will open your default mail client.</p>
+          <form id="submit-form" style="display:flex;flex-direction:column;gap:8px;max-width:420px">
+            <input type="text" id="name" placeholder="Your name (optional)" style="padding:8px;border-radius:8px;border:1px solid rgba(15,23,42,0.08)" />
+            <input type="email" id="email" placeholder="Your email (optional)" style="padding:8px;border-radius:8px;border:1px solid rgba(15,23,42,0.08)" />
+            <input type="url" id="link" placeholder="Link to your research (https://...)" required style="padding:8px;border-radius:8px;border:1px solid rgba(15,23,42,0.08)" />
+            <textarea id="message" rows="3" placeholder="Optional note" style="padding:8px;border-radius:8px;border:1px solid rgba(15,23,42,0.08)"></textarea>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button type="button" class="btn" onclick="submitLink()">Submit Link</button>
+              <span id="submit-status" style="font-size:13px;color:var(--muted)"></span>
+            </div>
+          </form>
+        </div>
+
+        <hr style="margin:12px 0" />
+        <div style="font-size:14px">
+          <strong>Research files:</strong><br/>
+          <a href="./Bibliography-WP#3.docx">Annotated Bibliography (.docx)</a><br/>
+          <a href="./Research Log and Proposal-Task-9.2.docx">Research Log & Proposal (.docx)</a><br/>
+          <a href="./Research Outline-Task 10.1.docx">Research Outline (.docx)</a>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <!-- Featured image removed per request -->
+
+  <!-- Activism Movements Image -->
+  <section class="card" style="text-align:center;margin-top:20px">
+    <img src="./activism-movements.jpg" alt="Activism Movements" style="max-width:100%;width:90%;height:auto;border-radius:12px;box-shadow:0 8px 24px rgba(2,6,23,0.12)" />
+  </section>
+
+  <!-- Works Cited -->
+  <!-- Conclusion -->
+  <section id="conclusion" class="card">
+    <div class="section-title"><span class="dot" style="background:#6b7280"></span><h2>Conclusion</h2></div>
+    <p>
+      Hashtag activism has transformed modern civic engagement by giving people simple, powerful tools to raise awareness and mobilize communities. Movements like <strong>#MeToo</strong> and <strong>#JusticeForGeorgeFloyd</strong> show how online visibility can spark real-world action when public engagement and clear organization work together. While digital activism has limits, responsible participation and strong digital literacy help ensure that online advocacy leads to meaningful, lasting change.
+    </p>
+  </section>
+
+  <!-- References -->
+  <section id="references" class="card">
+    <h2>References</h2>
+    <ol class="cite">
+      <li>Auxier, Brooke, and Colleen McClain. <em>Americans’ Views of and Experiences with Activism on Social Media</em>. Pew Research Center, 29 June 2023.</li>
+      <li>Bailey, Moya. <em>Hashtag Activism</em>. EBSCO Research Starters, 2022.</li>
+      <li>Chang, Ho-Chun Herbert, Allissa Richardson, and Emilio Ferrara. “#JusticeForGeorgeFloyd: How Instagram Facilitated the 2020 Black Lives Matter Protests.” <em>PLOS ONE</em>, vol. 17, no. 12, 2022.</li>
+      <li>Chauhan, Hritika. “Social Media Activism: The Power of Hashtags and Online Movements.” <em>Spring Journals</em>, 2021.</li>
+      <li>Jackson, Sarah J., Moya Bailey, and Brooke Foucault Welles. <em>#HashtagActivism: Networks of Race and Gender Justice</em>. MIT Press, 2020.</li>
+      <li>Onyari, A. J., and O. F. Ekevere. “Social Media Activism: The Power of Hashtags and Online Movements in Driving Social Change.” <em>International Journal of Arts and Humanities</em>, vol. 13, no. 4, 2025.</li>
+      <li>Roy, S. K., and S. S. Chatterjee. “Hashtag Activism and Brand Response.” <em>Journal of the Academy of Marketing Science</em>, 2024.</li>
+      <li>Zulli, Diana, et al. “Evaluating Hashtag Activism: Theoretical Challenges and Frameworks.” <em>Participations</em>, vol. 17, no. 1, 2021.</li>
+    </ol>
+  </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>&copy; <strong>Research</strong> • Hashtag Activism</div>
+      <div class="muted">Built for ENGL 1100 • Use responsibly • Images & sources credited above</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal for image preview -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-inner card">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+      <strong id="modal-title">Image preview</strong>
+      <a href="#" class="close" onclick="closeModal(event)">Close</a>
+    </div>
+    <div style="text-align:center">
+      <img id="modal-img" src="" alt="" style="max-width:100%;height:auto;border-radius:8px" />
+    </div>
+  </div>
+</div>
+
+<script>
+  // Force header image to reload (cache-buster) so newly uploaded files appear immediately
+  try{
+    var h = document.getElementById('header-img');
+    if(h) h.src = '/header-image?ts=' + Date.now();
+  }catch(e){}
+  function openModal(src){
+    var modal = document.getElementById('modal');
+    document.getElementById('modal-img').src = src;
+    modal.style.display = 'flex';
+    modal.setAttribute('aria-hidden','false');
+  }
+  function closeModal(e){
+    if(e) e.preventDefault();
+    var modal = document.getElementById('modal');
+    modal.style.display = 'none';
+    modal.setAttribute('aria-hidden','true');
+  }
+  // close on Escape
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  async function submitLink(){
+    var status = document.getElementById('submit-status');
+    var name = document.getElementById('name') ? document.getElementById('name').value : '';
+    var email = document.getElementById('email') ? document.getElementById('email').value : '';
+    var link = document.getElementById('link') ? document.getElementById('link').value : '';
+    var message = document.getElementById('message') ? document.getElementById('message').value : '';
+    if(!link){ status.textContent = 'Please enter a URL.'; return; }
+    try{
+      var resp = await fetch('/submit', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({name, email, link, message, timestamp: new Date().toISOString()})
+      });
+      if(resp.ok){ status.textContent = 'Submitted — thank you!'; if(document.getElementById('submit-form')) document.getElementById('submit-form').reset(); return; }
+    }catch(err){ }
+    var subject = encodeURIComponent('Research link submission');
+    var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nLink: ' + link + '\n\nNote:\n' + message);
+    window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
+  }
+</script>
+
+</body>
+</html>

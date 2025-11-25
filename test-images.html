@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Test</title>
+  <style>
+    body { background: #f0f0f0; padding: 20px; }
+    h1 { color: #333; }
+    .test { border: 2px solid red; padding: 10px; margin: 10px 0; }
+    img { max-width: 100%; height: auto; border: 1px solid blue; }
+  </style>
+</head>
+<body>
+  <h1>Image Loading Test</h1>
+  
+  <div class="test">
+    <p><strong>Test 1: Direct PNG from hashtag_images folder</strong></p>
+    <img src="./hashtag_images/000.png" alt="Test 000" />
+    <p>If you see a colored rectangle above, images are loading.</p>
+  </div>
+
+  <div class="test">
+    <p><strong>Test 2: All gallery images</strong></p>
+    <img src="./hashtag_images/000.png" alt="img 0" style="width:150px; height:100px;" />
+    <img src="./hashtag_images/001.png" alt="img 1" style="width:150px; height:100px;" />
+    <img src="./hashtag_images/002.png" alt="img 2" style="width:150px; height:100px;" />
+    <img src="./hashtag_images/003.png" alt="img 3" style="width:150px; height:100px;" />
+    <img src="./hashtag_images/004.png" alt="img 4" style="width:150px; height:100px;" />
+    <img src="./hashtag_images/005.png" alt="img 5" style="width:150px; height:100px;" />
+  </div>
+
+  <div class="test">
+    <p><strong>Diagnostics:</strong></p>
+    <p>If above images show broken image icons, check browser console (F12) for network errors.</p>
+  </div>
+</body>
+</html>
